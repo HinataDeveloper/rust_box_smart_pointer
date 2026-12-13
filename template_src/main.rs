@@ -1,8 +1,8 @@
 // main.rs
-// Date: ... ... ... 2026
+// Date: Mon Dec 14 2026
 // Educational and Practice Rust Programming Language Code
 
-// Project: ...
+// Project: Learning Box Smart Pointer
 // Goal: ...
 // Dependency: ...
 
