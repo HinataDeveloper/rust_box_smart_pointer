@@ -3,5 +3,5 @@
 version = 4
 
 [[package]]
-name = "project_name"
+name = "rust_box_smart_pointer"
 version = "0.1.0"
